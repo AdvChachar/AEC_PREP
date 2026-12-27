@@ -13,8 +13,8 @@ The short version: send the live link plus the invite below, and ask for the sho
 **Send just the live link:** **https://advchachar.github.io/AEC_PREP/**
 
 - It is hosted on **GitHub Pages** and works in current Chrome, Edge, Firefox or Safari on a laptop or phone.
-- There is no app-store install, no sign-up, no ads and no tracking. Progress is saved inside each tester's own browser on their own device.
-- The first load needs an internet connection; after that, moving around the loaded app makes no network calls.
+- There is no app-store install, no sign-up and no ads. Progress is saved inside each tester's own browser on their own device. Anonymous, cookieless visit counts (GoatCounter) help improve the app.
+- The first load needs an internet connection; after that the app keeps working offline — analytics pings are simply skipped.
 - **Offline copy:** a tester who wants full offline use can open the GitHub repo (https://github.com/AdvChachar/AEC_PREP), choose **Code → Download ZIP**, extract it, and open `index.html`. Keep the `css/`, `js/`, `data/` and `reference/` folders beside it. This is not required for the beta test.
 
 **Do not send:** your exported AEC Prep backup (`.json`). It can contain your essay drafts and progress. Testers should start fresh.
@@ -28,7 +28,7 @@ Replace `[Name]` and send:
 ```text
 Hi [Name] — I’ve built AEC Prep, a free practice app for the Assistant Election Commissioner (BS-17) test, and I’d value your beta feedback.
 
-AEC Prep — created by Mr. CHACHAR — has 1,000 practice MCQs with explanations, high-yield notes, mock exams, an essay lab and interview practice. It opens in your browser with no app install, no sign-up, no ads and no tracking; your progress stays on your own device.
+AEC Prep — created by Mr. CHACHAR — has 1,000 practice MCQs with explanations, high-yield notes, mock exams, an essay lab and interview practice. It opens in your browser with no app install, no sign-up and no ads; your progress stays on your own device.
 
 Try it here: https://advchachar.github.io/AEC_PREP/
 
